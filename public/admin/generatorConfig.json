@@ -1,0 +1,31 @@
+{
+  "theme": "um blog sobre restauração de biblias.",
+  "categories": [
+    {
+      "value": "um-blog-sobre-restaura-o-de-biblias",
+      "label": "Um blog sobre restauração de biblias."
+    },
+    {
+      "value": "dicas",
+      "label": "Dicas de Um blog sobre restauração de biblias."
+    },
+    {
+      "value": "analises",
+      "label": "Análises e Guias"
+    }
+  ],
+  "images": [
+    {
+      "value": "/recommended-um-blog-sobre-restaura-o-de-biblias-1.jpg",
+      "label": "Um blog sobre restauração de biblias. Premium"
+    },
+    {
+      "value": "/recommended-um-blog-sobre-restaura-o-de-biblias-2.jpg",
+      "label": "Um blog sobre restauração de biblias. Custo-Benefício"
+    },
+    {
+      "value": "/recommended-um-blog-sobre-restaura-o-de-biblias-3.jpg",
+      "label": "Melhores Um blog sobre restauração de biblias."
+    }
+  ]
+}
